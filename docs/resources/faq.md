@@ -37,6 +37,11 @@ To see the current code and implementation work, check the
 
 :::
 
+:::{dropdown} Where can I find third-party Dash infrastructure providers?
+
+The [Chain.Love Dash directory](https://dash.chain.love) compares Dash API and RPC providers and other infrastructure services.
+:::
+
 ## DPNS names
 
 :::{tip}
